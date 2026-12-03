@@ -1,6 +1,6 @@
 # The Law of Fairness
 
-This repository contains the complete ten-book **Law of Fairness** series and the **Illustrated Guide to Fairness**. The scientific research program is presented in **Per-Stream Terminal Valence Closure (PTVC): A Boundary Hypothesis and Framework for Empirical Testing** and **Life History and the Continuing Route: A Prospective Terminal-Choice Experiment**.
+This repository contains the complete ten-book **Law of Fairness** series, the **Illustrated Guide to Fairness**, and three complementary research papers. **Per-Stream Terminal Valence Closure (PTVC)** presents the formal scientific hypothesis. **Life History and the Continuing Route** develops a prospective laboratory experiment, while **Fairness Within a Life** explores the philosophical foundations and consequences of the Law of Fairness.
 
 **Life is not fair. Life may be fair. Between those two sentences lies the question at the heart of the Law of Fairness.**
 
@@ -10,7 +10,7 @@ From that starting point, the ten books follow the question in different directi
 
 The books are presented as an invitation to inquiry. Readers are encouraged to examine the ideas, question the assumptions, challenge the conclusions, consider alternative explanations, and explore what these proposals could mean for individuals and for the future of civilization.
 
-The Illustrated Guide, all ten books, and both research papers are available to read directly from this repository.
+The Illustrated Guide, all ten books, and all three research papers are available to read directly from this repository.
 
 ---
 
@@ -135,6 +135,18 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 The paper connects the theoretical prediction to observable outcomes through randomized assignments and masked observation. It sets out the mathematical reasoning, experimental procedures and statistical analysis, with a control-only feasibility phase preceding terminal trials. Written for researchers, laboratories and prospective funders, this self-contained proposal also addresses biological validation, reproducibility and the practical requirements for implementation. It provides a focused path toward testing a specified consequence of the Law of Fairness.
 
 [**Read or download Life History and the Continuing Route**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Life%20History%20and%20the%20Continuing%20Route.pdf)
+
+---
+
+# Fairness Within a Life
+
+**Fairness Within a Life: The Law of Fairness and Its Philosophical Consequences** asks what fairness would mean if every complete qualifying conscious stream ended with equal accumulated positive and negative experience. Building on **PTVC**, it examines what makes experiences belong to a single conscious subject and how their magnitudes could be compared. It considers what kind of natural order could account for the proposed balance and how such an explanation might be tested.
+
+The paper then asks what makes a life worth living if completed lives share the same net experiential balance. Drawing on major philosophical traditions, it develops an account of well-being that recognizes the value of agency and meaningful relationships while giving moral significance to the way suffering is experienced and addressed. It explores how the discovery of such a balance could reshape debates about justice and moral responsibility as well as the problem of evil and the meaning of death. Written for philosophers and readers interested in the deeper implications of the Law of Fairness, it offers a self-contained philosophical entry point into the larger project.
+
+**[Read or download Fairness Within a Life](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Fairness%20Within%20a%20Life.pdf)**
+
+---
 
 # An Open Invitation
 
