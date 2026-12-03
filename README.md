@@ -1,6 +1,6 @@
 # The Law of Fairness
 
-This repository contains the complete ten-book **Law of Fairness** series, the **Illustrated Guide to Fairness**, and three complementary research papers. **Per-Stream Terminal Valence Closure (PTVC)** presents the formal scientific hypothesis. **Life History and the Continuing Route** develops a prospective laboratory experiment, while **Fairness Within a Life** explores the philosophical foundations and consequences of the Law of Fairness.
+This repository contains the complete ten-book **Law of Fairness** series, the **Illustrated Guide to Fairness**, and four complementary research papers. **Per-Stream Terminal Valence Closure (PTVC)** presents the formal scientific hypothesis. **Life History and the Continuing Route** develops a prospective laboratory experiment, while **Fairness Within a Life** explores the philosophical foundations and consequences of the Law of Fairness. **Could Life Be Fair?** investigates the plausibility of lifetime balance and its potential connection to the origins of consciousness.
 
 **Life is not fair. Life may be fair. Between those two sentences lies the question at the heart of the Law of Fairness.**
 
@@ -10,7 +10,7 @@ From that starting point, the ten books follow the question in different directi
 
 The books are presented as an invitation to inquiry. Readers are encouraged to examine the ideas, question the assumptions, challenge the conclusions, consider alternative explanations, and explore what these proposals could mean for individuals and for the future of civilization.
 
-The Illustrated Guide, all ten books, and all three research papers are available to read directly from this repository.
+The Illustrated Guide, all ten books, and all four research papers are available to read directly from this repository.
 
 ---
 
@@ -145,6 +145,16 @@ The paper connects the theoretical prediction to observable outcomes through ran
 The paper then asks what makes a life worth living if completed lives share the same net experiential balance. Drawing on major philosophical traditions, it develops an account of well-being that recognizes the value of agency and meaningful relationships while giving moral significance to the way suffering is experienced and addressed. It explores how the discovery of such a balance could reshape debates about justice and moral responsibility as well as the problem of evil and the meaning of death. Written for philosophers and readers interested in the deeper implications of the Law of Fairness, it offers a self-contained philosophical entry point into the larger project.
 
 **[Read or download Fairness Within a Life](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Fairness%20Within%20a%20Life.pdf)**
+
+---
+
+# Could Life Be Fair?
+
+**Could Life Be Fair? The Plausibility of the Law of Fairness and the Search for the Origins of Consciousness** investigates whether the proposed lifetime balance of pleasure and pain could reveal something fundamental about how consciousness arises. Building on **PTVC**, it develops the conjecture that mind may emerge from DNA-associated biological organization and that a dynamic regulatory system could retain information about accumulated felt experience. The paper examines how this information might influence motivation and how a mathematical boundary rule could govern the completion of a conscious life. It also explores the possibility that subjective experience extends throughout living organisms, including those without nervous systems.
+
+Drawing on research into molecular memory, epigenetics and genomic recording, the paper develops proposed experiments to distinguish the DNA-associated mechanism from competing neural and distributed explanations. It presents a ninety-day discovery program through which researchers and advanced artificial intelligence teams could investigate existing datasets, develop mathematical models and design experiments capable of testing distinct aspects of the hypothesis. Written for researchers and readers interested in the biological foundations of consciousness, it connects the search for the origins of mind with a systematic scientific investigation of the Law of Fairness.
+
+**[Read or download Could Life Be Fair?](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Could%20Life%20Be%20Fair.pdf)**
 
 ---
 
