@@ -1,6 +1,6 @@
 # The Law of Fairness
 
-This repository contains the complete ten-book **Law of Fairness** series, the **Illustrated Guide to Fairness**, and four complementary research papers. **Per-Stream Terminal Valence Closure (PTVC)** presents the formal scientific hypothesis. **Life History and the Continuing Route** develops a prospective laboratory experiment, while **Fairness Within a Life** explores the philosophical foundations and consequences of the Law of Fairness. **Could Life Be Fair?** investigates the plausibility of lifetime balance and its potential connection to the origins of consciousness.
+This repository contains the complete ten-book **Law of Fairness** series, the **Illustrated Guide to Fairness**, and five complementary research papers. **Per-Stream Terminal Valence Closure (PTVC)** presents the formal scientific hypothesis. **Life History and the Continuing Route** develops a prospective laboratory experiment, while **Fairness Within a Life** explores the philosophical foundations and consequences of the Law of Fairness. **Could Life Be Fair?** investigates the plausibility of lifetime balance and its potential connection to the origins of consciousness. **Transparent Cities and the Future of Government** proposes a new model of public service designed to strengthen leadership, advance governmental accountability and establish stronger foundations for lasting world peace.
 
 **Life is not fair. Life may be fair. Between those two sentences lies the question at the heart of the Law of Fairness.**
 
@@ -10,7 +10,7 @@ From that starting point, the ten books follow the question in different directi
 
 The books are presented as an invitation to inquiry. Readers are encouraged to examine the ideas, question the assumptions, challenge the conclusions, consider alternative explanations, and explore what these proposals could mean for individuals and for the future of civilization.
 
-The Illustrated Guide, all ten books, and all four research papers are available to read directly from this repository.
+The Illustrated Guide, all ten books, and all five research papers are available to read directly from this repository.
 
 ---
 
@@ -155,6 +155,16 @@ The paper then asks what makes a life worth living if completed lives share the 
 Drawing on research into molecular memory, epigenetics and genomic recording, the paper develops proposed experiments to distinguish the DNA-associated mechanism from competing neural and distributed explanations. It presents a ninety-day discovery program through which researchers and advanced artificial intelligence teams could investigate existing datasets, develop mathematical models and design experiments capable of testing distinct aspects of the hypothesis. Written for researchers and readers interested in the biological foundations of consciousness, it connects the search for the origins of mind with a systematic scientific investigation of the Law of Fairness.
 
 **[Read or download Could Life Be Fair?](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Could%20Life%20Be%20Fair.pdf)**
+
+---
+
+# Transparent Cities and the Future of Government
+
+**Transparent Cities and the Future of Government: A New Model of Public Service for Accountable Leadership and Lasting World Peace** asks how civilization could transform the way its future leaders are prepared, selected and held accountable. It proposes an international network of transparent cities where adults voluntarily undertake a vow of public service and accept continuous recording and public release of their observable lives throughout the cities and their connecting transportation system, without off-record intervals during active service. Through public admission votes and years of education and practical responsibility, prospective leaders would develop a record of conduct that citizens could examine long before an election. Independent journalism and source-linked artificial intelligence would help the public navigate that record, while structured deliberation and decision dossiers would make the reasoning behind consequential choices accessible to everyone. Residents would remain free to leave at any time with an immediate exit stipend and their earned pension.
+
+Drawing on research in political accountability and institutional design, the paper develops a framework for evaluating the benefits of transparent cities against comparably supported alternatives. It presents a staged transition across ten-, twenty-five- and fifty-year horizons, beginning with a voluntary pilot and advancing through lawfully established government cities toward a federation of cooperating nations. The long-term vision is to make corruption harder to conceal, public power more accountable and international commitments easier to verify. The paper also explores how the Law of Fairness could inform a vision of utopia founded on human agency and meaningful opportunities, while establishing an institutional research program that can be evaluated independently of the lifetime-balance hypothesis. Written for researchers, policymakers and readers interested in the future of civilization, it offers a practical starting point for a multigenerational effort to achieve lasting world peace.
+
+**[Read or download Transparent Cities and the Future of Government](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Transparent%20Cities%20and%20the%20Future%20of%20Government.pdf)**
 
 ---
 
