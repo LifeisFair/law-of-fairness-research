@@ -46,7 +46,7 @@ Explore the question of whether every complete conscious life could be fair at t
 
 [**Watch Questions About Fairness**](https://www.youtube.com/watch?v=_-4jB8ZL4c4&t=31s)
 
-### More from the Law of Fairness
+### The Equality Beneath Appearances
 
 This twenty-slide introduction to the first book in the series explores how the proposed lifetime balance of pleasure and pain could transform our understanding of happiness and the possibilities we create through our choices.
 
