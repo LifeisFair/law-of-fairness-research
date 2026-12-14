@@ -12,6 +12,16 @@ The books are presented as an invitation to inquiry. Readers are encouraged to e
 
 The Illustrated Guide, all ten books, and all five research papers are available to read directly from this repository.
 
+## Academic Profiles and Research Repositories
+
+Explore the academic publications of Stephen Takowsky and follow the ongoing research behind the Law of Fairness through these public profiles and repositories.
+
+- [**PhilPeople / PhilPapers**](https://philpeople.org/profiles/stephen-takowsky)
+- [**Zenodo**](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220009-0008-1768-920X%22)
+- [**SSRN**](https://papers.ssrn.com/Sol3/Cf_Dev/AbsByAuth.cfm?per_id=13929888)
+- [**Google Scholar**](https://scholar.google.com/citations?user=2O04NysAAAAJ&hl=en)
+- [**ORCID**](https://orcid.org/0009-0008-1768-920X)
+
 ---
 
 # Illustrated Guide to Fairness
@@ -20,21 +30,37 @@ The **Illustrated Guide to Fairness** offers an accessible visual introduction t
 
 It is designed as a starting point for readers who want a shorter visual introduction before moving into the full books.
 
-**[Read or download the Illustrated Guide to Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Illustrated%20Guide%20to%20Fairness.pdf)**
+[**Read or download the Illustrated Guide to Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Illustrated%20Guide%20to%20Fairness.pdf)
 
 ## Watch the Project Guides
+
+### A Deeper Possibility
+
+Could the universe be fair in a way that cannot be seen from the outside? This video introduces the central hypothesis and the proposed scientific investigation of lifetime balance.
+
+[**Watch A Deeper Possibility**](https://www.youtube.com/watch?v=N4WYPevJ44Q)
+
+### Questions About Fairness
+
+Explore the question of whether every complete conscious life could be fair at the level of felt experience, even when outward circumstances differ profoundly.
+
+[**Watch Questions About Fairness**](https://www.youtube.com/watch?v=_-4jB8ZL4c4&t=31s)
+
+### More from the Law of Fairness
+
+[**Watch the featured video on YouTube**](https://www.youtube.com/watch?v=622g25dxXZY&t=5s)
 
 ### Illustrated Guide to Fairness — Video
 
 Prefer to begin visually? This video brings the **Illustrated Guide to Fairness** to life and offers a guided introduction to the central questions behind the Law of Fairness before you enter the full books.
 
-**[Watch the Illustrated Guide to Fairness video](https://lawoffairness.s.gy/IG)**
+[**Watch the Illustrated Guide to Fairness video**](https://lawoffairness.s.gy/IG)
 
 ### Law of Fairness Series Map — Video
 
 The **Law of Fairness Series Map** shows how the ten books connect as one journey, beginning with the central question and its scientific investigation before expanding into life, spirituality, civilization, constitutional structure, and lasting peace.
 
-**[Watch the Law of Fairness Series Map video](https://lawoffairness.s.gy/SM)**
+[**Watch the Law of Fairness Series Map video**](https://lawoffairness.s.gy/SM)
 
 ---
 
@@ -44,7 +70,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Law of Fairness** introduces the central question behind the series: could a complete conscious life contain a deeper form of fairness even when its visible circumstances appear profoundly unequal? It explores consciousness, identity, dreams, choice, meaningful goals, and the possibility that the full story of lived experience may reveal something that outward appearances cannot.
 
-**[Read or download The Law of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Law%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Law of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Law%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -52,7 +78,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Science of Fairness** asks what observable signature a law of lifetime fairness might leave in nature. It develops the central hypothesis into a scientific research program involving measurement, mathematics, neuroscience, behavior, sleep, dreams, simulations, longitudinal studies, and competing explanations, asking what evidence could support, narrow, or challenge the proposed Law.
 
-**[Read or download The Science of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Science%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Science of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Science%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -60,7 +86,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Utopia of Fairness** imagines an advanced civilization built around freedom, human possibility, prosperity, and far greater transparency of public power. It explores government, technology, education, work, journalism, culture, care, privacy, and international cooperation while asking how institutions could make corruption harder to hide and give people greater freedom to build lives worth living.
 
-**[Read or download The Utopia of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Utopia%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Utopia of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Utopia%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -68,7 +94,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Transition of Fairness** explores how an ambitious vision of a better civilization could become a practical, multigenerational project. Built around a fifty-year horizon, it considers research, funding, infrastructure, voluntary pilots, technology, leadership preparation, public participation, international cooperation, and the evidence needed to determine when reforms should advance, pause, or change.
 
-**[Read or download The Transition of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Transition%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Transition of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Transition%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -76,7 +102,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Life of Fairness** brings the larger ideas of the series into everyday life. It examines attention, emotion, habits, relationships, work, money, health, digital distraction, resilience, moderation, and meaningful goals, asking how the choices and conditions of the present can widen or narrow the possibilities available to us in the future.
 
-**[Read or download The Life of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Life%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Life of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Life%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -84,7 +110,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Religion of Fairness** brings questions of suffering, joy, mortality, gratitude, hope, and meaning into conversation with the Law of Fairness. It explores religious and nonreligious traditions, prayer, ritual, service, forgiveness, community, spiritual leadership, and freedom of conscience while asking how wonder, spirituality, and honest inquiry might coexist.
 
-**[Read or download The Religion of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Religion%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Religion of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Religion%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -92,7 +118,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Government of Fairness** explores how public institutions could become both more capable and more accountable. From schools, benefits, courts, policing, and public contracts to artificial intelligence, emergency powers, transparency, appeals, and remedies, the book asks how government can solve difficult problems while remaining answerable to the people it serves.
 
-**[Read or download The Government of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Government%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Government of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Government%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -100,7 +126,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The City of Fairness** develops the idea of a voluntary Transparent City where people seeking future public responsibility could spend years learning, serving, debating, and practicing judgment before taking office. It explores leadership preparation, education, crisis simulations, technology, public trust, privacy, accountability, and what years of sustained preparation might reveal that a political campaign cannot.
 
-**[Read or download The City of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20City%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The City of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20City%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -108,7 +134,7 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Constitution of Fairness** presents an annotated constitutional model for an era of artificial intelligence, digital identity, automated systems, and increasingly powerful institutions. It explores privacy, due process, lawful authority, human responsibility, independent review, emergency powers, non-digital access, and the procedures needed to keep human rights meaningful as technology becomes more capable.
 
-**[Read or download The Constitution of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Constitution%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Constitution of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Constitution%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
@@ -116,15 +142,15 @@ The **Law of Fairness Series Map** shows how the ten books connect as one journe
 
 **The Peace of Fairness** explores what humanity could build if more of its resources were released from conflict, insecurity, corruption, and mistrust. It connects peace to housing, health, education, energy, work, trade, infrastructure, public finance, defense conversion, climate resilience, and reconstruction, asking how lasting cooperation could create greater stability and more room for human possibility.
 
-**[Read or download The Peace of Fairness](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Peace%20of%20Fairness%20Reference%20Edition.pdf)**
+[**Read or download The Peace of Fairness**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/The%20Peace%20of%20Fairness%20Reference%20Edition.pdf)
 
 ---
 
 # Per-Stream Terminal Valence Closure (PTVC)
 
-**Per-Stream Terminal Valence Closure: A Boundary Hypothesis and Framework for Empirical Testing** presents the focused technical formulation of the scientific hypothesis at the center of the Law of Fairness. It asks whether, within each complete qualifying conscious stream, total positive and negative felt experience could be finite and exactly equal, and develops the mathematical framework, measurement requirements, endpoint logic, competing explanations, falsification criteria, simulations, and staged empirical studies needed to investigate that possibility. Written for researchers and technically interested readers, PTVC provides a concise, self-contained scientific entry point into the larger research program developed throughout **The Science of Fairness**. 
+**Per-Stream Terminal Valence Closure: A Boundary Hypothesis and Framework for Empirical Testing** presents the focused technical formulation of the scientific hypothesis at the center of the Law of Fairness. It asks whether, within each complete qualifying conscious stream, total positive and negative felt experience could be finite and exactly equal, and develops the mathematical framework, measurement requirements, endpoint logic, competing explanations, falsification criteria, simulations, and staged empirical studies needed to investigate that possibility. Written for researchers and technically interested readers, PTVC provides a concise, self-contained scientific entry point into the larger research program developed throughout **The Science of Fairness**.
 
-**[Read or download Per-Stream Terminal Valence Closure (PTVC)](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Per-Stream%20Terminal%20Valence%20Closure.pdf)**
+[**Read or download Per-Stream Terminal Valence Closure (PTVC)**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Per-Stream%20Terminal%20Valence%20Closure.pdf)
 
 ---
 
@@ -144,7 +170,7 @@ The paper connects the theoretical prediction to observable outcomes through ran
 
 The paper then asks what makes a life worth living if completed lives share the same net experiential balance. Drawing on major philosophical traditions, it develops an account of well-being that recognizes the value of agency and meaningful relationships while giving moral significance to the way suffering is experienced and addressed. It explores how the discovery of such a balance could reshape debates about justice and moral responsibility as well as the problem of evil and the meaning of death. Written for philosophers and readers interested in the deeper implications of the Law of Fairness, it offers a self-contained philosophical entry point into the larger project.
 
-**[Read or download Fairness Within a Life](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Fairness%20Within%20a%20Life.pdf)**
+[**Read or download Fairness Within a Life**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Fairness%20Within%20a%20Life.pdf)
 
 ---
 
@@ -154,7 +180,7 @@ The paper then asks what makes a life worth living if completed lives share the 
 
 Drawing on research into molecular memory, epigenetics and genomic recording, the paper develops proposed experiments to distinguish the DNA-associated mechanism from competing neural and distributed explanations. It presents a ninety-day discovery program through which researchers and advanced artificial intelligence teams could investigate existing datasets, develop mathematical models and design experiments capable of testing distinct aspects of the hypothesis. Written for researchers and readers interested in the biological foundations of consciousness, it connects the search for the origins of mind with a systematic scientific investigation of the Law of Fairness.
 
-**[Read or download Could Life Be Fair?](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Could%20Life%20Be%20Fair.pdf)**
+[**Read or download Could Life Be Fair?**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Could%20Life%20Be%20Fair.pdf)
 
 ---
 
@@ -164,7 +190,7 @@ Drawing on research into molecular memory, epigenetics and genomic recording, th
 
 Drawing on research in political accountability and institutional design, the paper develops a framework for evaluating the benefits of transparent cities against comparably supported alternatives. It presents a staged transition across ten-, twenty-five- and fifty-year horizons, beginning with a voluntary pilot and advancing through lawfully established government cities toward a federation of cooperating nations. The long-term vision is to make corruption harder to conceal, public power more accountable and international commitments easier to verify. The paper also explores how the Law of Fairness could inform a vision of utopia founded on human agency and meaningful opportunities, while establishing an institutional research program that can be evaluated independently of the lifetime-balance hypothesis. Written for researchers, policymakers and readers interested in the future of civilization, it offers a practical starting point for a multigenerational effort to achieve lasting world peace.
 
-**[Read or download Transparent Cities and the Future of Government](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Transparent%20Cities%20and%20the%20Future%20of%20Government.pdf)**
+[**Read or download Transparent Cities and the Future of Government**](https://github.com/LifeisFair/law-of-fairness-research/blob/main/Transparent%20Cities%20and%20the%20Future%20of%20Government.pdf)
 
 ---
 
@@ -180,16 +206,16 @@ The hope is to encourage thoughtful discussion, new insights, and a wider conver
 
 ## Law of Fairness
 
-**Official Website:**  
-https://lawoffairness.com
+**Official Website:**\
+[https://lawoffairness.com](https://lawoffairness.com/)
 
-**Discord:**  
-https://discord.gg/zgPVXJuvx6
+**Discord:**\
+[https://discord.gg/zgPVXJuvx6](https://discord.gg/zgPVXJuvx6)
 
-**Contact:**  
-team@lawoffairness.com
+**Contact:**\
+[team@lawoffairness.com](mailto:team@lawoffairness.com)
 
-**Publisher:**  
+**Publisher:**\
 Law of Fairness LLC
 
 Copyright © 2026 Law of Fairness LLC. All rights reserved.
