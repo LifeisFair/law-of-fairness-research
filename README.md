@@ -48,15 +48,17 @@ Explore the question of whether every complete conscious life could be fair at t
 
 ### More from the Law of Fairness
 
+This twenty-slide introduction to the first book in the series explores how the proposed lifetime balance of pleasure and pain could transform our understanding of happiness and the possibilities we create through our choices.
+
 [**Watch the featured video on YouTube**](https://www.youtube.com/watch?v=622g25dxXZY&t=5s)
 
-### Illustrated Guide to Fairness — Video
+### Illustrated Guide to Fairness
 
-Prefer to begin visually? This video brings the **Illustrated Guide to Fairness** to life and offers a guided introduction to the central questions behind the Law of Fairness before you enter the full books.
+This video brings the **Illustrated Guide to Fairness** to life and offers a guided introduction to the central questions behind the Law of Fairness before you enter the full books.
 
 [**Watch the Illustrated Guide to Fairness video**](https://lawoffairness.s.gy/IG)
 
-### Law of Fairness Series Map — Video
+### Law of Fairness Series Map 
 
 The **Law of Fairness Series Map** shows how the ten books connect as one journey, beginning with the central question and its scientific investigation before expanding into life, spirituality, civilization, constitutional structure, and lasting peace.
 
