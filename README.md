@@ -217,6 +217,9 @@ The hope is to encourage thoughtful discussion, new insights, and a wider conver
 **Contact:**\
 [team@lawoffairness.com](mailto:team@lawoffairness.com)
 
+**Author:**\
+Stephen Takowsky
+
 **Publisher:**\
 Law of Fairness LLC
 
