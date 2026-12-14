@@ -56,13 +56,13 @@ This twenty-slide introduction to the first book in the series explores how the 
 
 This video brings the **Illustrated Guide to Fairness** to life and offers a guided introduction to the central questions behind the Law of Fairness before you enter the full books.
 
-[**Watch Illustrated Guide to Fairness video**](https://lawoffairness.s.gy/IG)
+[**Watch Illustrated Guide to Fairness**](https://lawoffairness.s.gy/IG)
 
 ### Law of Fairness Series Map 
 
 The **Law of Fairness Series Map** shows how the ten books connect as one journey, beginning with the central question and its scientific investigation before expanding into life, spirituality, civilization, constitutional structure, and lasting peace.
 
-[**Watch Law of Fairness Series Map video**](https://lawoffairness.s.gy/SM)
+[**Watch Law of Fairness Series Map**](https://lawoffairness.s.gy/SM)
 
 ---
 
