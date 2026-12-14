@@ -50,19 +50,19 @@ Explore the question of whether every complete conscious life could be fair at t
 
 This twenty-slide introduction to the first book in the series explores how the proposed lifetime balance of pleasure and pain could transform our understanding of happiness and the possibilities we create through our choices.
 
-[**Watch the featured video on YouTube**](https://www.youtube.com/watch?v=622g25dxXZY&t=5s)
+[**Watch The Equality Beneath Appearances**](https://www.youtube.com/watch?v=622g25dxXZY&t=5s)
 
 ### Illustrated Guide to Fairness
 
 This video brings the **Illustrated Guide to Fairness** to life and offers a guided introduction to the central questions behind the Law of Fairness before you enter the full books.
 
-[**Watch the Illustrated Guide to Fairness video**](https://lawoffairness.s.gy/IG)
+[**Watch Illustrated Guide to Fairness video**](https://lawoffairness.s.gy/IG)
 
 ### Law of Fairness Series Map 
 
 The **Law of Fairness Series Map** shows how the ten books connect as one journey, beginning with the central question and its scientific investigation before expanding into life, spirituality, civilization, constitutional structure, and lasting peace.
 
-[**Watch the Law of Fairness Series Map video**](https://lawoffairness.s.gy/SM)
+[**Watch Law of Fairness Series Map video**](https://lawoffairness.s.gy/SM)
 
 ---
 
