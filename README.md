@@ -52,6 +52,12 @@ This twenty-slide introduction to the first book in the series explores how the 
 
 [**Watch The Equality Beneath Appearances**](https://www.youtube.com/watch?v=622g25dxXZY&t=5s)
 
+### Searching for a Signature
+
+This twenty-slide introduction to the second book in the series explores how scientists could investigate the proposed lifetime balance of pleasure and pain and discover whether a single law of nature connects experiences separated by decades.
+
+**[Watch Searching for a Signature](https://lawoffairness.s.gy/ScienceSignature)**
+
 ### Illustrated Guide to Fairness
 
 This video brings the **Illustrated Guide to Fairness** to life and offers a guided introduction to the central questions behind the Law of Fairness before you enter the full books.
