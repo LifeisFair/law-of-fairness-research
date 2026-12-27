@@ -38,37 +38,37 @@ It is designed as a starting point for readers who want a shorter visual introdu
 
 Could the universe be fair in a way that cannot be seen from the outside? This video introduces the central hypothesis and the proposed scientific investigation of lifetime balance.
 
-[**Watch A Deeper Possibility**](https://www.youtube.com/watch?v=N4WYPevJ44Q)
+[**Watch A Deeper Possibility**](https://www.tiktok.com/@lawoffairness/video/7711833846366473486)
 
 ### Questions About Fairness
 
 Explore the question of whether every complete conscious life could be fair at the level of felt experience, even when outward circumstances differ profoundly.
 
-[**Watch Questions About Fairness**](https://www.youtube.com/watch?v=_-4jB8ZL4c4&t=31s)
+[**Watch Questions About Fairness**](https://www.tiktok.com/@lawoffairness/video/7712210913742310686)
 
 ### The Equality Beneath Appearances
 
 This twenty-slide introduction to the first book in the series explores how the proposed lifetime balance of pleasure and pain could transform our understanding of happiness and the possibilities we create through our choices.
 
-[**Watch The Equality Beneath Appearances**](https://www.youtube.com/watch?v=622g25dxXZY&t=5s)
+[**Watch The Equality Beneath Appearances**](https://www.tiktok.com/@lawoffairness/video/7714537885797584159)
 
 ### Searching for a Signature
 
 This twenty-slide introduction to the second book in the series explores how scientists could investigate the proposed lifetime balance of pleasure and pain and discover whether a single law of nature connects experiences separated by decades.
 
-**[Watch Searching for a Signature](https://lawoffairness.s.gy/ScienceSignature)**
+**[Watch Searching for a Signature](https://www.tiktok.com/@lawoffairness/video/7723803084157144334)**
 
 ### Illustrated Guide to Fairness
 
 This video brings the **Illustrated Guide to Fairness** to life and offers a guided introduction to the central questions behind the Law of Fairness before you enter the full books.
 
-[**Watch Illustrated Guide to Fairness**](https://lawoffairness.s.gy/IG)
+[**Watch Illustrated Guide to Fairness**](https://www.tiktok.com/@lawoffairness/video/7681025961185283342)
 
 ### Law of Fairness Series Map 
 
 The **Law of Fairness Series Map** shows how the ten books connect as one journey, beginning with the central question and its scientific investigation before expanding into life, spirituality, civilization, constitutional structure, and lasting peace.
 
-[**Watch Law of Fairness Series Map**](https://lawoffairness.s.gy/SM)
+[**Watch Law of Fairness Series Map**](https://www.tiktok.com/@lawoffairness/video/7681423529815969037)
 
 ---
 
@@ -216,6 +216,9 @@ The hope is to encourage thoughtful discussion, new insights, and a wider conver
 
 **Official Website:**\
 [https://lawoffairness.com](https://lawoffairness.com/)
+
+**TikTok:**\
+[https://www.tiktok.com/@lawoffairness](https://www.tiktok.com/@lawoffairness)
 
 **Discord:**\
 [https://discord.gg/zgPVXJuvx6](https://discord.gg/zgPVXJuvx6)
